@@ -1,3 +1,17 @@
 Lista de técnicas, dicas e funções para o Intelie Pipes:
 
+## Transformando dados
+
+* [Calculando % do total de uma categoria](percentual-value)
+* [Agregando dados de dois fluxos por propriedade](correlate-and-aggregate)
+
+## Exibição & formatação
+
 * [Ordenando por uma lista de grupos](sort-by-group-list)
+* [Definindo cores por nome de propriedade](named-color)
+* [Traduzindo nome por código para agregar](aggregated-group-by)
+
+## Monitorias
+
+* [Alertando na ausência de eventos](monitoring-events)
+* [Comparando volume com a semana passada](monitoring-last-week)
