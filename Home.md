@@ -4,7 +4,7 @@ Lista de técnicas, dicas e funções para o Intelie Pipes:
 
 * [Calculando % do total de uma categoria](percentual-value)
 * [Agregando dados de dois fluxos por propriedade](correlate-and-aggregate)
-* [Selecionar o nth elemento de um batch](take-nth)
+* [Selecionar o nth elemento de um batch](Selecionar o nth elemento de um batch)
 
 ## Exibição & formatação
 
