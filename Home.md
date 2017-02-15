@@ -11,6 +11,7 @@ Lista de técnicas, dicas e funções para o Intelie Pipes:
 * [Ordenando por uma lista de grupos](sort-by-group-list)
 * [Definindo cores por nome de propriedade](named-color)
 * [Traduzindo nome por código para agregar](aggregated-group-by)
+* [Formatando valores em mil, milhão e bilhão automaticamente](big-numbers-formatter)
 
 ## Monitorias
 
