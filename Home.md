@@ -17,6 +17,7 @@ Lista de técnicas, dicas e funções para o Intelie Pipes:
 ## Filtros
 
 * [Como saber se uma lookup está vazia?](empty-lookup)
+* [Populando lookup automaticamente](auto-lookup)
 
 ## Monitorias
 
