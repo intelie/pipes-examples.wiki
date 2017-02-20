@@ -14,6 +14,10 @@ Lista de técnicas, dicas e funções para o Intelie Pipes:
 * [Formatando valores em mil, milhão e bilhão automaticamente](big-numbers-formatter)
 * [Formatando percentual](percentual-format)
 
+## Filtros
+
+* [Como saber se uma lookup está vazia?](empty-lookup)
+
 ## Monitorias
 
 * [Alertando na ausência de eventos](monitoring-events)
